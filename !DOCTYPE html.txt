@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2026 PREMIUM BOHOL TRAVEL - 4인 가족 완벽 가이드</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&display=swap');
+        body { font-family: 'Noto Sans KR', sans-serif; background-color: #0f172a; color: #f8fafc; }
+        .gradient-text { background: linear-gradient(135deg, #38bdf8, #0ea5e9); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .hero-bg { background-image: linear-gradient(rgba(15, 23, 42, 0.6), rgba(15, 23, 42, 0.95)), url('https://images.unsplash.com/photo-1518391846015-55a9cc003b25?auto=format&fit=crop&w=1920&q=80'); }
+    </style>
+</head>
+<body class="overflow-x-hidden">
+
+    <header class="hero-bg bg-cover bg-center min-h-screen flex flex-col justify-center items-center text-center px-4 relative">
+        <div class="absolute top-6 left-6 text-xl font-bold tracking-wider text-sky-400">BOHOL 2026</div>
+        <h1 class="text-4xl md:text-7xl font-extrabold mb-6 tracking-tight animate-fade-in">
+            가장 완벽한 낙원, <span class="gradient-text">보홀(Bohol)</span>
+        </h1>
+        <p class="text-lg md:text-2xl text-slate-300 max-w-3xl mb-8 font-light leading-relaxed">
+            광명에서 보홀 공항까지 원스톱 가이드부터 4인 가족을 위한 6박 7일 럭셔리 힐링 마스터피스 팩을 만나보세요.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4">
+            <a href="#itinerary" class="bg-sky-500 hover:bg-sky-600 text-white font-semibold px-8 py-4 rounded-full shadow-lg transition-all transform hover:-translate-y-1">6박 7일 일정 보기</a>
+            <a href="#media" class="bg-slate-800 hover:bg-slate-700 text-slate-200 font-semibold px-8 py-4 rounded-full border border-slate-700 transition-all transform hover:-translate-y-1"><i class="fas fa-play mr-2"></i> 홍보 영상 보기</a>
+        </div>
+    </header>
+
+    <section id="media" class="py-20 px-4 md:px-12 max-w-7xl mx-auto">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl md:text-5xl font-bold mb-4">Why Bohol in 2026?</h2>
+            <div class="w-20 h-1 bg-sky-500 mx-auto rounded-full"></div>
+            <p class="text-slate-400 mt-4">2026년 현재 가장 핫한 필리핀의 청정 보석, 보홀의 리얼 뷰</p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center mb-16">
+            <div class="space-y-6">
+                <div class="border-l-4 border-sky-500 pl-4">
+                    <h3 class="text-2xl font-bold text-slate-100">탁 트인 천혜의 대자연과 인프라의 조화</h3>
+                </div>
+                <p class="text-slate-300 leading-relaxed">
+                    보홀은 필리핀 내에서도 가장 안전하고 깨끗한 리조트 특구로 급부상했습니다. 세계적인 기적이라 불리는 초콜릿 힐스, 지구상에서 가장 작은 타르시어(안경원숭이), 그리고 세계 5대 다이빙 포인트인 발리카삭 섬이 여러분을 기다립니다.
+                </p>
+                <div class="grid grid-cols-2 gap-4 pt-4">
+                    <div class="bg-slate-800 p-4 rounded-xl text-center"><h4 class="text-sky-400 font-bold text-xl">26°C ~ 32°C</h4><p class="text-xs text-slate-400 mt-1">평균 연중 기온</p></div>
+                    <div class="bg-slate-800 p-4 rounded-xl text-center"><h4 class="text-sky-400 font-bold text-xl">치안 만족도 1위</h4><p class="text-xs text-slate-400 mt-1">필리핀 내 최고 수준</p></div>
+                </div>
+            </div>
+            <div class="relative rounded-2xl overflow-hidden shadow-2xl border border-slate-700 aspect-video bg-slate-900">
+                <iframe class="absolute top-0 left-0 w-full h-full" src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Bohol Promotional Video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+            <div class="relative overflow-hidden rounded-xl group shadow-md">
+                <img src="https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=600&q=80" alt="Chocolate Hills" class="w-full h-64 object-cover transform group-hover:scale-110 transition-transform duration-500">
+                <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-transparent to-transparent flex items-end p-4"><p class="font-bold text-lg">초콜릿 힐스 (Chocolate Hills)</p></div>
+            </div>
+            <div class="relative overflow-hidden rounded-xl group shadow-md">
+                <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=600&q=80" alt="Alona Beach" class="w-full h-64 object-cover transform group-hover:scale-110 transition-transform duration-500">
+                <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-transparent to-transparent flex items-end p-4"><p class="font-bold text-lg">알로나 비치 (Alona Beach)</p></div>
+            </div>
+            <div class="relative overflow-hidden rounded-xl group shadow-md">
+                <img src="https://images.unsplash.com/photo-1682687220063-4742bd7fd538?auto=format&fit=crop&w=600&q=80" alt="Balicasag Island" class="w-full h-64 object-cover transform group-hover:scale-110 transition-transform duration-500">
+                <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-transparent to-transparent flex items-end p-4"><p class="font-bold text-lg">발리카삭 거북이 스노클링</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-slate-900 py-20 px-4 md:px-12">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-5xl font-bold mb-4 text-white">Luxury Accommodations</h2>
+                <p class="text-sky-400">4인 가족 투숙에 최적화된 최고급 프리미엄 리조트 2선</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="bg-slate-800 rounded-2xl overflow-hidden shadow-xl border border-slate-700 flex flex-col justify-between">
+                    <div>
+                        <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=800&q=80" alt="Henann Resort" class="w-full h-72 object-cover">
+                        <div class="p-6">
+                            <span class="bg-sky-500/20 text-sky-400 text-xs px-3 py-1 rounded-full font-bold uppercase">Family-Friendly 5-Star</span>
+                            <h3 class="text-2xl font-bold mt-3 mb-2">헤난 리조트 알로나 비치 (Henann Resort)</h3>
+                            <p class="text-slate-400 text-sm leading-relaxed">
+                                보홀에서 가장 거대한 규모와 독보적인 3개의 초대형 수영장을 보유한 리조트입니다. 알로나 비치와 직결되어 있어 4인 가족이 물놀이를 즐기기에 최고의 접근성을 자랑하며 family suite 룸 보유로 넓은 공간을 보장합니다.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="p-6 pt-0 border-t border-slate-700/50 flex justify-between items-center mt-4">
+                        <span class="text-slate-400 text-xs">보홀 중심가 위치 / 접근성 극상</span>
+                        <span class="text-sky-400 font-bold">★ 9.2 / 10</span>
+                    </div>
+                </div>
+
+                <div class="bg-slate-800 rounded-2xl overflow-hidden shadow-xl border border-slate-700 flex flex-col justify-between">
+                    <div>
+                        <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=800&q=80" alt="Amorita Resort" class="w-full h-72 object-cover">
+                        <div class="p-6">
+                            <span class="bg-emerald-500/20 text-emerald-400 text-xs px-3 py-1 rounded-full font-bold uppercase">Private Luxury</span>
+                            <h3 class="text-2xl font-bold mt-3 mb-2">아모리타 리조트 (Amorita Resort)</h3>
+                            <p class="text-slate-400 text-sm leading-relaxed">
+                                알로나 비치 동쪽 절벽 위에 위치하여 환상적인 오션뷰와 완벽한 프라이빗을 보장하는 최고급 럭셔리 부티크 리조트입니다. 번잡함을 벗어나 가족만의 고요하고 품격 있는 휴식을 원할 때 강력하게 추천하는 2026년 베스트 셀러입니다.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="p-6 pt-0 border-t border-slate-700/50 flex justify-between items-center mt-4">
+                        <span class="text-slate-400 text-xs">독채 빌라 & 인피니티 풀 완비</span>
+                        <span class="text-emerald-400 font-bold">★ 9.5 / 10</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 px-4 md:px-12 max-w-5xl mx-auto">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl md:text-5xl font-bold mb-4">Perfect Route Guide</h2>
+            <p class="text-slate-400">경기도 광명시 거주 4인 가족을 위한 가장 지치지 않는 최적의 이동 동선</p>
+        </div>
+
+        <div class="relative border-l border-slate-700 ml-4 md:ml-32 space-y-12">
+            <div class="relative pl-8 md:pl-12">
+                <div class="absolute -left-4 top-0 bg-sky-500 w-8 h-8 rounded-full flex items-center justify-center text-white font-bold text-sm shadow">1</div>
+                <h4 class="text-xl font-bold text-slate-200">광명 - 인천공항 (콜밴 이용 제안)</h4>
+                <p class="text-slate-400 text-sm mt-1">
+                    4인 가족 캐리어(최소 3~4개) 이동 시 공항버스는 대기 및 이동 번거로움이 큽니다. 광명 전역에서 출발하는 <span class="text-sky-400 font-semibold">대형 카니발 공항 콜밴</span>을 사전 예약하여 도어 투 도어(Door to Door)로 체력을 보존하며 인천공항 제1/2여객터미널로 수월하게 이동합니다. (소요시간 약 50분~1시간)
+                </p>
+            </div>
+            <div class="relative pl-8 md:pl-12">
+                <div class="absolute -left-4 top-0 bg-sky-500 w-8 h-8 rounded-full flex items-center justify-center text-white font-bold text-sm shadow">2</div>
+                <h4 class="text-xl font-bold text-slate-200">인천공항 - 보홀 팡라오 공항 (직항 항공편)</h4>
+                <p class="text-slate-400 text-sm mt-1">
+                    경유 없는 쾌적한 여행을 위해 제주항공, 필리핀항공 등에서 운항하는 <span class="text-sky-400 font-semibold">보홀(TAG) 팡라오 직항 노선</span>을 이용합니다. 주로 야간/새벽 비행기 편이 많으므로 비행기 안에서 수면을 취하는 일정이 기상 컨디션 조절에 유리합니다. (비행시간 약 4시간 30분)
+                </p>
+            </div>
+            <div class="relative pl-8 md:pl-12">
+                <div class="absolute -left-4 top-0 bg-sky-500 w-8 h-8 rounded-full flex items-center justify-center text-white font-bold text-sm shadow">3</div>
+                <h4 class="text-xl font-bold text-slate-200">보홀 공항 - 리조트 (픽업 차량 서비스)</h4>
+                <p class="text-slate-400 text-sm mt-1">
+                    새롭게 단장한 보홀 팡라오 국제공항은 주요 리조트(헤난, 아모리타 등)가 밀집한 알로나 지역과 매우 가깝습니다(차량 10~15분 거리). 리조트나 한인 현지 투어 업체를 통해 <span class="text-sky-400 font-semibold">전용 단독 밴(Van) 픽업 서비스</span>를 사전 신청하여 공항 바로 앞에서 대기 없이 리조트 로비까지 한 번에 이동합니다.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section id="itinerary" class="bg-slate-900 py-20 px-4 md:px-12">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-5xl font-bold mb-4">6 Nights 7 Days Itinerary</h2>
+                <p class="text-sky-400">체력 소모는 최소화하고 시그니처 투어는 꽉 채운 가족 맞춤형 황금 일정</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="bg-slate-800 p-6 rounded-2xl border border-slate-700">
+                    <span class="text-xs font-bold text-sky-400 uppercase tracking-widest">DAY 1 - 2</span>
+                    <h3 class="text-xl font-bold mt-2 mb-4 border-b border-slate-700 pb-2">설레는 출발 & 리조트 힐링</h3>
+                    <ul class="space-y-3 text-sm text-slate-300">
+                        <li><i class="fas fa-check text-sky-400 mr-2"></i>광명에서 새벽/야간 콜밴 탑승 및 출국</li>
+                        <li><i class="fas fa-check text-sky-400 mr-2"></i>보홀 도착 후 리조트 체크인 및 휴식</li>
+                        <li><i class="fas fa-check text-sky-400 mr-2"></i>오후: 리조트 내 수영장 및 알로나 비치 산책</li>
+                        <li><i class="fas fa-check text-sky-400 mr-2"></i>석식: 비치 프론트 씨푸드 그릴 레스토랑</li>
+                    </ul>
+                </div>
+                <div class="bg-slate-800 p-6 rounded-2xl border border-slate-700">
+                    <span class="text-xs font-bold text-sky-400 uppercase tracking-widest">DAY 3 (추천 액티비티)</span>
+                    <h3 class="text-xl font-bold mt-2 mb-4 border-b border-slate-700 pb-2">발리카삭 돌핀 호핑 투어</h3>
+                    <ul class="space-y-3 text-sm text-slate-300">
+                        <li><i class="fas fa-star text-amber-400 mr-2"></i>오전: 이른 아침 야생 돌고래 와칭</li>
+                        <li><i class="fas fa-check text-sky-400 mr-2"></i>발리카삭 샌드바 및 산호 포인트 스노클링</li>
+                        <li><i class="fas fa-check text-sky-400 mr-2"></i>바다거북이(Turtle)와 만나는 경이로운 체험</li>
+                        <li><i class="fas fa-check text-sky-400 mr-2"></i>오후: 리조트 복귀 후 전신 마사지 테라피</li>
+                    </ul>
+                </div>
+                <div class="bg-slate-800 p-6 rounded-2xl border border-slate-700">
+                    <span class="text-xs font-bold text-sky-400 uppercase tracking-widest">DAY 4 (추천 액티비티)</span>
+                    <h3 class="text-xl font-bold mt-2 mb-4 border-b border-slate-700 pb-2">보홀 시그니처 육지 투어</h3>
+                    <ul class="space-y-3 text-sm text-slate-300">
+                        <li><i class="fas fa-star text-amber-400 mr-2"></i>초콜릿 힐스 전망대 방문 및 ATV 체험</li>
+                        <li><i class="fas fa-check text-sky-400 mr-2"></i>안경원숭이(Tarsier) 보호구역 탐방</li>
+                        <li><i class="fas fa-check text-sky-400 mr-2"></i>로복강(Loboc River) 유람선 선상 뷔페 런취</li>
+                        <li><i class="fas fa-check text-sky-400 mr-2"></i>맨메이드 포레스트 드라이브 및 인증샷</li>
+                    </ul>
+                </div>
+                <div class="bg-slate-800 p-6 rounded-2xl border border-slate-700">
+                    <span class="text-xs font-bold text-sky-400 uppercase tracking-widest">DAY 5</span>
+                    <h3 class="text-xl font-bold mt-2 mb-4 border-b border-slate-700 pb-2">나팔링 나이트 반딧불 투어</h3>
+                    <ul class="space-y-3 text-sm text-slate-300">
+                        <li><i class="fas fa-check text-sky-400 mr-2"></i>오전: 나팔링 포인트 정권 정어리떼 스노클링</li>
+                        <li><i class="fas fa-check text-sky-400 mr-2"></i>오후: 쇼핑몰(ICM) 기념품 및 현지 과일 쇼핑</li>
+                        <li><i class="fas fa-star text-amber-400 mr-2"></i>야간: 아바탄강 청정 반딧불(Firefly) 보트 투어</li>
+                    </ul>
+                </div>
+                <div class="bg-slate-800 p-6 rounded-2xl border border-slate-700">
+                    <span class="text-xs font-bold text-sky-400 uppercase tracking-widest">DAY 6 - 7</span>
+                    <h3 class="text-xl font-bold mt-2 mb-4 border-b border-slate-700 pb-2">온전한 여유 & 아쉬운 귀국</h3>
+                    <ul class="space-y-3 text-sm text-slate-300">
+                        <li><i class="fas fa-check text-sky-400 mr-2"></i>Day 6: 리조트 내 자유시간 (레이트 체크아웃 활용)</li>
+                        <li><i class="fas fa-check text-sky-400 mr-2"></i>공항 이동 전 마지막 한인 웰빙 스파 이용</li>
+                        <li><i class="fas fa-check text-sky-400 mr-2"></i>팡라오 국제공항 출국 수속</li>
+                        <li><i class="fas fa-check text-sky-400 mr-2"></i>Day 7: 인천공항 도착 후 콜밴 편으로 광명 안전 귀가</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 px-4 md:px-12 max-w-5xl mx-auto">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl md:text-5xl font-bold mb-4">Estimated Budget</h2>
+            <p class="text-slate-400">성인 4인 기준 6박 7일 총 예상 경비 요약 리포트 (2026년 트렌드 기준 고정비 반영)</p>
+        </div>
+
+        <div class="overflow-x-auto bg-slate-800 rounded-2xl shadow-xl border border-slate-700">
+            <table class="w-full text-left border-collapse">
+                <thead>
+                    <tr class="bg-slate-700/50 text-sky-400 text-sm uppercase font-bold tracking-wider">
+                        <th class="p-5">항목 분류</th>
+                        <th class="p-5">상세 내용</th>
+                        <th class="p-5 text-right">예상 금액(4인 합계)</th>
+                    </tr>
+                </thead>
+                <tbody class="divide-y divide-slate-700 text-sm text-slate-300">
+                    <tr>
+                        <td class="p-5 font-bold text-white">항공권</td>
+                        <td class="p-5">인천-보홀 왕복 직항 정기편 (LCC 기준 사전 예약)</td>
+                        <td class="p-5 text-right font-semibold text-emerald-400">2,000,000 원</td>
+                    </tr>
+                    <tr>
+                        <td class="p-5 font-bold text-white">숙박비</td>
+                        <td class="p-5">5성급 헤난 리조트 패밀리룸 또는 객실 2개 (6박 기준)</td>
+                        <td class="p-5 text-right font-semibold text-emerald-400">2,100,000 원</td>
+                    </tr>
+                    <tr>
+                        <td class="p-5 font-bold text-white">교통비 (국내/현지)</td>
+                        <td class="p-5">광명-인천공항 왕복 콜밴 비용 + 현지 공항 단독 픽업/드랍 밴</td>
+                        <td class="p-5 text-right font-semibold text-emerald-400">350,000 원</td>
+                    </tr>
+                    <tr>
+                        <td class="p-5 font-bold text-white">현지 액티비티 투어</td>
+                        <td class="p-5">발리카삭 호핑 + 육지 시그니처 단독 투어 + 반딧불 투어 일체</td>
+                        <td class="p-5 text-right font-semibold text-emerald-400">750,000 원</td>
+                    </tr>
+                    <tr>
+                        <td class="p-5 font-bold text-white">식비 및 개인 경비</td>
+                        <td class="p-5">6박 7일 가족 외식(씨푸드, 현지식) 및 마사지, 팁, 비상금 포함</td>
+                        <td class="p-5 text-right font-semibold text-emerald-400">1,200,000 원</td>
+                    </tr>
+                    <tr class="bg-sky-950/40 text-base font-bold">
+                        <td class="p-5 text-sky-400">합계 (Total)</td>
+                        <td class="p-5 text-slate-400 font-normal text-xs">※ 환율 및 시즌(성수기/비수기)별 변동 가능성 있음</td>
+                        <td class="p-5 text-right text-sky-400 text-xl">약 6,400,000 원</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <footer class="bg-slate-950 py-12 text-center text-slate-500 border-t border-slate-800 text-sm">
+        <p class="mb-2">&copy; 2026 Premium Bohol Travel Agency. All rights reserved.</p>
+        <p class="text-xs">이 페이지는 Google Apps Script Web App 배포 최적화 포맷으로 개발되었습니다.</p>
+    </footer>
+
+</body>
+</html>
